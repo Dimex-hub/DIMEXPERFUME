@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Dimex Hub — Home</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<header class="header">
+		<div class="container nav">
+			<div class="brand">
+				<span class="logo" aria-hidden="true"></span>
+				<span>Dimex Hub</span>
+			</div>
+			<nav>
+				<a href="index.html">Home</a>
+				<a href="login.html">Dimex</a>
+				<a class="cta" href="https://wa.me/2347071386804" target="_blank">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<section class="hero card">
+			<h1>Welcome to Dimex Hub</h1>
+			<p class="text-muted">We connect you with great products — discover Dimex's perfume collection and place orders via WhatsApp.</p>
+		</section>
+
+		<section class="card" style="margin-top:18px">
+			<h2>Featured</h2>
+			<div class="grid">
+				<div class="card"><img src="perfume.jpg" alt="perfume.jpg" style="height:160px;object-fit:cover;border-radius:8px"/></div>
+				<div class="card"><img src="perfume (2).jpg" alt="perfume (2).jpg" style="height:160px;object-fit:cover;border-radius:8px"/></div>
+				<div class="card"><img src="perfume (3).jpg" alt="perfume (3).jpg" style="height:160px;object-fit:cover;border-radius:8px"/></div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			© <span id="year">2026</span> DIMEX HUB — Made with care.
+		</footer>
+	</main>
+
+	<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
